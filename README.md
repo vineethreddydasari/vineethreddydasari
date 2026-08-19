@@ -6,7 +6,16 @@ I'm passionate about building intelligent solutions using **Artificial Intellige
 
 I enjoy building practical AI/ML projects that solve real-world problems and help me strengthen my skills in **Python, Machine Learning, Data Science, NLP, and AI application development**. I have worked on projects such as **Disease Prediction** and **Credit Score Prediction**, where I applied data preprocessing, feature engineering, model training, evaluation, and prediction techniques.
 
-### 🚀 What I’m Currently Focused On
+📍 Location
+
+Hyderabad, Telangana, India
+
+📫 Connect with Me
+
+* Email: [vineethreddydasari@gmail.com]
+* LinkedIn: linkedin.com/in/vineethreddy-dasari-a591972a4/
+---
+### 🚀I’m Currently Focused On
 
 * 🤖 Machine Learning & Deep Learning
 * 🧠 Artificial Intelligence & Generative AI
