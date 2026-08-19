@@ -13,7 +13,7 @@ Hyderabad, Telangana, India
 📫 Connect with Me
 
 * Email: [vineethreddydasari@gmail.com]
-* LinkedIn: linkedin.com/in/vineethreddy-dasari-a591972a4/
+* LinkedIn: https://www.linkedin.com/in/vineethreddy-dasari-a591972a4/
 ---
 ### 🚀I’m Currently Focused On
 
